@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="eCommerce Suite" verbose="1">
+  <test name="Functional Test">
+    <!-- <packages>
+      <package name="com.juaracoding.pertemuan10.authentications" />
+    </packages> -->
+    <classes>
+      <class name="com.juaracoding.pertemuan10.AuthenticationTest"></class>
+    </classes>
+  </test>
+
+  <test name="Regression Test">
+    <packages>
+      <package name="com.juaracoding.pertemuan10.authentications" />
+    </packages>
+    <!-- <classes>
+      <class name="com.juaracoding.pertemuan10.AuthenticationTest"></class>
+    </classes> -->
+  </test>
+</suite>
